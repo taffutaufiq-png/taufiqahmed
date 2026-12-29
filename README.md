@@ -61,7 +61,6 @@ Learning today, securing tomorrow! 🔐
 - 🔐 Learn Ethical Hacking fundamentals.
 - 🌐 Improve Network Security knowledge.
 - 🐧 Practice Linux commands.
-- 🔎 Explore vulnerability assessment.
 - 🛡️ Develop SOC monitoring skills.
 - 📚 Complete cybersecurity certifications.
 
