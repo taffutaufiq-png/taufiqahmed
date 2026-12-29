@@ -30,8 +30,8 @@ Looking for opportunities to learn, gain hands-on experience, and grow as a Cybe
 
 🤝 Let's Connect
 
-- LinkedIn: [Add LinkedIn Profile URL]
-- Email: [Add Email Address]
+- LinkedIn: https://www.linkedin.com/in/taufiq-ahmed-40a509405?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- Email: tuffutaufiq@gmail.com
 
 Learning today, securing tomorrow! 🔐
 ### 🧰 Tools & Technologies
