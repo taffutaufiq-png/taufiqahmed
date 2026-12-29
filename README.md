@@ -79,3 +79,7 @@ Learning today, securing tomorrow! 🔐
 - 👯 Interested in collaborating on Security Projects
 - 💬 Ask me about Linux, Python, and Networking
 - 🎯 Goal: Build a career in Cybersecurity
+### 📫 Contact Me
+- 📧 Email: tuffutaufiq@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/taufiq-ahmed-40a509405?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- 📱 Phone: 7416663302
