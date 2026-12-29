@@ -73,3 +73,6 @@ Learning today, securing tomorrow! 🔐
 ## 💬 Fun Fact
 
 "Every expert was once a beginner. Keep learning and keep securing! 🔐"
+<p align="center">
+  <img src="cybersecurity-banner.png" width="100%" alt="Taufiq Ahmed Cybersecurity Banner">
+</p>
