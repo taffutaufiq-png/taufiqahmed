@@ -73,6 +73,9 @@ Learning today, securing tomorrow! 🔐
 ## 💬 Fun Fact
 
 "Every expert was once a beginner. Keep learning and keep securing! 🔐"
-<p align="center">
-  <img src="C:\Users\sheik ameeruddin\Downloads\WhatsApp Image 2026-12-29 at 15.07.10.png" width="100%" alt="Cybersecurity Banner">
-</p>
+### 📊 GitHub Activity
+- 🔭 Working on Cybersecurity projects
+- 🌱 Learning Ethical Hacking and Network Security
+- 👯 Interested in collaborating on Security Projects
+- 💬 Ask me about Linux, Python, and Networking
+- 🎯 Goal: Build a career in Cybersecurity
