@@ -5,7 +5,7 @@ Hi 👋, I'm Taufiq Ahmed
 
 Welcome to my GitHub profile!
 
-I'm passionate about Cybersecurity, Network Security, and Ethical Hacking. Currently developing my technical knowledge and practical skills in cybersecurity.
+I'm passionate about Cybersecurity, Network Security. Currently developing my technical knowledge and practical skills in cybersecurity.
 
 🛡️ Skills & Technologies
 
