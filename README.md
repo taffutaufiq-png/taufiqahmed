@@ -74,5 +74,5 @@ Learning today, securing tomorrow! 🔐
 
 "Every expert was once a beginner. Keep learning and keep securing! 🔐"
 <p align="center">
-  <img src="WhatsApp Image 2026-12-29 at 15.07.10" width="100%" alt="Taufiq Ahmed Cybersecurity Banner">
+  <img src="./WhatsApp Image 2026-12-29 at 15.07.10.png" width="100%" alt="Cybersecurity Banner">
 </p>
