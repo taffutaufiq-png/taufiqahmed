@@ -34,3 +34,14 @@ Looking for opportunities to learn, gain hands-on experience, and grow as a Cybe
 - Email: [Add Email Address]
 
 Learning today, securing tomorrow! 🔐
+### 🧰 Tools & Technologies
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
