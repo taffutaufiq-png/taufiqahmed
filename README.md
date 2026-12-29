@@ -1,7 +1,7 @@
 # taufiqahmed
 Hi 👋, I'm Taufiq Ahmed
 
-🔐 Aspiring Cybersecurity Professional | SOC Analyst Enthusiast
+🔐  Cybersecurity Professional | SOC Analyst Enthusiast
 
 Welcome to my GitHub profile!
 
@@ -56,3 +56,20 @@ Learning today, securing tomorrow! 🔐
 ## 👁️ Profile Visitors
 
 ![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blue)
+## 🎯 My Cybersecurity Goals
+
+- 🔐 Learn Ethical Hacking fundamentals.
+- 🌐 Improve Network Security knowledge.
+- 🐧 Practice Linux commands.
+- 🔎 Explore vulnerability assessment.
+- 🛡️ Develop SOC monitoring skills.
+- 📚 Complete cybersecurity certifications.
+
+## 📜 Certifications & Training
+
+- Cybersecurity Training – VCube Institute
+- Currently learning Network Security and SOC fundamentals.
+
+## 💬 Fun Fact
+
+"Every expert was once a beginner. Keep learning and keep securing! 🔐"
